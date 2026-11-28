@@ -87,7 +87,7 @@
     </nav>
     <div class="window">
       <div class="titlebar"><span class="d" aria-hidden="true"></span><span class="d" aria-hidden="true"></span><span class="d" aria-hidden="true"></span><span class="name">anwen.huang ~ home</span></div>
-      <div class="addr" aria-hidden="true"><span class="nav">&larr;&rarr;&#8635;</span><span class="url">anwenhuang.github.io</span></div>
+      <div class="addr" aria-hidden="true"><span class="nav">&larr;&rarr;&#8635;</span><span class="url">anwenhuang.com</span></div>
       <main class="content">
         <section class="pane on" id="home">
         <div class="hero">
@@ -187,7 +187,7 @@
         var t=document.querySelector('.tabs a[href="#'+x+'"]'); if(t) t.setAttribute("aria-selected", x===id ? "true" : "false");
       });
       document.querySelector(".titlebar .name").textContent="anwen.huang ~ "+id;
-      document.querySelector(".addr .url").textContent="anwenhuang.github.io"+(id==="home"?"":"/#"+id);
+      document.querySelector(".addr .url").textContent="anwenhuang.com"+(id==="home"?"":"/#"+id);
     }
     window.addEventListener("hashchange",function(){ show(location.hash.slice(1)); window.scrollTo(0,0); });
     show(location.hash.slice(1));
